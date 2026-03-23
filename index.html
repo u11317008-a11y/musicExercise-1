@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>音樂互動範例</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #1c1c1c;
+      color: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    .subtitle {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #aaa;
+    }
+    .category {
+      margin: 40px 0 20px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #ffcc00;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background-color: #2a2a2a;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #fff;
+    }
+    .card p {
+      font-size: 14px;
+      color: #ccc;
+    }
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #ffcc00;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .card a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <h1>音樂互動範例</h1>
+  <div class="subtitle">點擊卡片進入對應互動頁面，體驗聲音視覺化效果</div>
+
+  <!-- 入門 -->
+  <div class="category">入門</div>
+  <div class="grid">
+    <div class="card">
+      <h3>Hello Volume - 聲音視覺化起點</h3>
+      <p>取得音量並顯示數值，點擊播放後即時音量變化。</p>
+      <a href="sound1-1.html">進入體驗 →</a>
+    </div>
+  </div>
+
+  <!-- 練習 -->
+  <div class="category">練習</div>
+  <div class="grid">
+    <div class="card">
+      <h3>練習一：基礎長條音量表</h3>
+      <p>以長條圖即時顯示音量高低，隨音樂起伏。</p>
+      <a href="sound1-2.html">進入體驗 →</a>
+    </div>
+    <div class="card">
+      <h3>練習二：紅黃綠警示燈音量表</h3>
+      <p>紅、黃、綠三色警示燈依音量區間切換，直覺顯示大小聲。</p>
+      <a href="sound1-3.html">進入體驗 →</a>
+    </div>
+    <div class="card">
+      <h3>練習三：測試機歷史軌跡圖</h3>
+      <p>音量隨時間繪成軌跡，像測試機的歷史曲線。</p>
+      <a href="sound1-4.html">進入體驗 →</a>
+    </div>
+  </div>
+
+  <!-- 實戰 -->
+  <div class="category">實戰</div>
+  <div class="grid">
+    <div class="card">
+      <h3>會呼吸的發光球體</h3>
+      <p>一顆隨音量大小縮放、發光的球體，像在呼吸。</p>
+      <a href="sound2-1.html">進入體驗 →</a>
+    </div>
+    <div class="card">
+      <h3>實戰二：全場閃爍與能量方塊</h3>
+      <p>全畫面隨節奏閃爍，搭配能量方塊視覺。</p>
+      <a href="sound2-2.html">進入體驗 →</a>
+    </div>
+    <div class="card">
+      <h3>實戰三：平滑化的能量方塊</h3>
+      <p>平滑化的能量方塊，音量變化更順、不突兀。</p>
+      <a href="sound3-1.html">進入體驗 →</a>
+    </div>
+    <div class="card">
+      <h3>實戰四：重低音相機震動</h3>
+      <p>重低音時畫面震動，模擬相機晃動感。</p>
+      <a href="sound3-2.html">進入體驗 →</a>
+    </div>
+    <div class="card">
+      <h3>實戰五：樂團分工 (FFT)</h3>
+      <p>用 FFT 分離低、中、高頻，像樂團分工般分開視覺化。</p>
+      <a href="sound4-1.html">進入體驗 →</a>
+    </div>
+    <div class="card">
+      <h3>實戰六：經典 64 段頻譜圖</h3>
+      <p>經典 64 段頻譜條，橫向或縱向排列。</p>
+      <a href="sound4-2.html">進入體驗 →</a>
+    </div>
+  </div>
+
+  <!-- 挑戰 -->
+  <div class="category">挑戰</div>
+  <div class="grid">
+    <div class="card">
+      <h3>挑戰一：深海裡的史萊姆</h3>
+      <p>深海風格，史萊姆狀形體隨聲音變形。</p>
+      <a href="sound3-3.html">進入體驗 →</a>
+    </div>
+    <div class="card">
+      <h3>挑戰二：瘋狂的霓虹派對</h3>
+      <p>霓虹風格，多色線條或形狀隨音樂跳動。</p>
+      <a href="sound3-4.html">進入體驗 →</a>
+    </div>
+    <div class="card">
+      <h3>挑戰三：賽博龐克故障藝術</h3>
+      <p>賽博龐克風故障藝術，聲音驅動視覺錯位/閃爍。</p>
+      <a href="sound3-5.html">進入體驗 →</a>
+    </div>
+  </div>
+
+  <!-- Boss -->
+  <div class="category">Boss</div>
+  <div class="grid">
+    <div class="card">
+      <h3>Boss A：環形聲波雷達</h3>
+      <p>環形聲波雷達圖，聲音在圓形上展開。</p>
+      <a href="sound5-1.html">進入體驗 →</a>
+    </div>
+    <div class="card">
+      <h3>Boss B：聲控粒子宇宙</h3>
+      <p>聲控粒子宇宙，粒子隨聲音移動或增生。</p>
+      <a href="sound5-2.html">進入體驗 →</a>
+    </div>
+  </div>
+</body>
+</html>
